@@ -7,8 +7,8 @@
 //  screen from this data.
 //
 
-import BiangBiangUI
 internal import CoreFoundation
+import BiangBiangUI
 
 enum JapaneseConfig {
     @MainActor
@@ -55,6 +55,6 @@ enum JapaneseConfig {
             "outputTitle": "Romaji",
             "appSubtitle": "Convert Japanese to Romaji",
         ],
-        minimumOcrScaleFactor: 0.6,
+        minimumOcrScaleFactor: 0.6
     )
 }
