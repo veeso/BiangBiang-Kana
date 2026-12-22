@@ -20,6 +20,10 @@ Released on 2026-12-22
 
 > Release the app as 0.1.2 (versionCode 12).
 
+### Style
+
+- **ios:** sort imports and drop a trailing comma
+
 ## 0.1.1
 
 Released on 2026-10-28
