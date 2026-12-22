@@ -2,6 +2,16 @@
 
 All notable changes to this project are documented in this file.
 
+## 0.1.2
+
+Released on 2026-12-22
+
+### Build
+
+- **android:** bump BiangBiangUI to 0.5.2
+
+> Release the app as 0.1.2 (versionCode 12).
+
 ## 0.1.1
 
 Released on 2026-10-28
